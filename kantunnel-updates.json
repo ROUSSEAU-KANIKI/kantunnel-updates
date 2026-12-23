@@ -1,11 +1,13 @@
 {
   "app_update": {
-    "version_code": 2,
-    "version_name": "1.1",
-    "apk_url": "https://github.com/ROUSSEAU-KANIKI/kantunnel-updates/releases/download/v1.1/base.apk",
-    "changelog": "• Requêtes max (1–100), pause automatique HTTP 429 et vrai Auto Reconnect\n• Trafic Download/Upload en temps réel (octets/KB) dès la tentative de connexion\n• Barre Tweaks = liste des fichiers, bouton VIEW = configuration du fichier sélectionné\n• Support de tous les formats d'UID VMess/VLESS (v1–v5, hex 32, ID texte → UUIDv5)\n• Corrections WebSocket + SSL/TLS (VMess AEAD, VLESS, Trojan) et expiration HH:mm",
+    "version_code": 3,
+    "version_name": "1.2",
+    "apk_url": "https://github.com/ROUSSEAU-KANIKI/kantunnel-updates/releases/download/v1.2/base.apk",
+    "changelog": "• Compatibilité SSL/TLS renforcée pour anciens Android (Android 6.0.1+) avec certificats racines officiels Mozilla et TLS 1.2\n• Affichage simplifié « Pas de mise à jour » en cas d'erreur de vérification ou de téléchargement",
     "force_update": false
   },
   "announcements": [],
-  "configs": []
+  "configs": [
+    "kantun-lock://eyJmb3JtYXQiOiJrYW50dW4tc2VjdXJlIiwidiI6MSwibG9ja2VkIjp0cnVlLCJwd2QiOmZhbHNlLCJuYW1lIjoiSXItS0FOLU9yYW5nZS3wn42K8J+NivCfjYrwn42KIiwibm90ZSI6IklyLUtBTiBWT1VTIENPTk5FQ1QiLCJleHAiOjE3OTgzMjIzNDAwMDAsInNhbHQiOiJwTlVnVFUxT1hLaXR4M3lDbkNzaXFBPT0iLCJpdiI6ImdxazZpQnZsbGhTMnlYU3kiLCJkYXRhIjoiazFYMWZIR0EyR1wvSlRBeCtaXC94U2s4SEpEdDVmbnAyRWpyQlc4NGtCZElqUjNcL1ZLSEJBNFoxdk45TGVXUHgzRUhvMVwvMkM4XC9qVW0ya2pOeWtEUzBRZWw1eEszcGE4aVlQQUNocXV2XC85enhaSVpGMDJJZVZpSkZmUFNpMzVzb0tNRHQ1U2hzZVZsK1dqc1pLZW1kTzJcL1QrVzN2M1JMVjdISGlCenNYb09weFRwcmhTaXh2VWYrQ2R1T1crWVN5RXVvejRodWNqelVldTd2Q25ZaHV4bFVBQ25LNUpNUklBYVpoRVhtQjNCR0hkc3d2eGdcLzVyTnl6aDR6UFlzUmRIWDI0Q2hGekNPdUhXTWhkOFlxcDhONFllNVJuZWF6MVZxbFlHN3Q3RGo3M2xoWUEwMmlHXC9zUEMwSStOU2tKZEozS0RJQ0tEbHpEUmhsek1yK2plU3JNdHRMSEtvVUpWbU1XaWlRSmJOMVFsZGF2bmwzWTE0aHhibTdwMVc2T2R2ZU8zOHJBWGttS3VvdUJVNzFcLzVJeEx2QVAzaHZmRGEydDhGVW5ZRFNBdGZIeXdJbUxSNjUyeGJsNlppMnhSNzQ3UjRNY3VMQUdURlJQVGVVSWVNQXBibzErYWZPdnE1TnBrMmpzRzU5UXZPcnJxeWRzNDYrU3VHVHZlNTBjSjdKZ21pNTNwSkFVNnI5dGpiYjdvbW4ySUVsTE52TnZwYkxTbUorVkFsWVlQVGphXC95eWRIalJxOHI0S3BuRGM1eUp5TWhjZmhJVUw2QWV4cU82SFY1cXVmNWcxY2FUYmlqQWlQdGcyZmgwdGN4MEg0bVRPZU5JZjhqMnYreU9VSW44amFlc0V5MTlTZFlSdHFEbDl0NTNiNXdid05DK0RPR0RqVUR6dUZIbEpcL2xhSlZFV253T1VaYU1VaXdneWZ4bE8ySGsyeWc4SWpTTXhxV1wvNWlZTmtGWFJNMXNcL0ZQSndqUWM0TnVHS2FPTDdtUmRHU2FucU1BanpxK2tWY2NUcENqRndLeXl0Unh4QnBUTWRDaW5GazF4bUk4S1F1OGxUbThhQmhLXC9jXC9MOEF4UUZNQTVEQ1VxK0lWZmhkVHpOdlUydUwwNzdsM2VQVFJhMzZEK0tKZTFkN2pubFBaMUpySVNjVDVlMUVDNkFlc3VjTjQzNGF0YUFNdFk3U1hWQTlSUTM3K0I5b3hVS1dYRGZiQXlwMDJUM0t0TTJtblFLNzZUOXZLQlZcL29jT0dzZk9ST2VLN2JOSE96QVp0T3d5WjRjbnRZQ3hkVGNNWU0rb3V0UHgzWG5OTVYwcWZQSkFHUXZ6akZTTTF0eG9YR1o0aTFtNGx5XC9mVnZpT2N3NXVyTExWdVpndHhDRlpRUHd1Y1JSajBjM3NLTjN5Z3hLUjB5eDZyT0t0UzhvMGlGbUpkaGhcL3hIcnI1V2pyWTVxek14VWVrbnd1QmF3bHF6OEdLRGYrZlc1UTFMY3Y2bHcxN3c4M21qREpqcmY1amEwU2p1cWhwV1ZHbnNKV1lJa1ZcL0I4UVVVbE50b0NkUUt2c0M5d0dLY0dKMTEzMG1taThcL0lJSnpLTkFicDJITzUxYkNkOVZ0elZwS1EyNzFCK1EyaGZqcmt4cXh5bDBWamhNZFBlYm5YUjkralJSYkw3T2tWYjVaOU1CNWsyd3FMK3N2amRWb1IzXC9KUTUyck1Fa2xPM09jdlhkbUIxTDdBOFFOR280KzV6d2RkNjdmNm1xRFYrZDdYcUd5dTFTTEdcL0lEcHJPWk5CK3Q3cFNxZWs1cGVSQ1ZjdFB2MW9mNFpLc09idG05VE91ZE9IRmNsRmdsSVhTOWhqMXhXOEY1S1p1bTBMTFNyYTdpXC9raFhyQWtmOVFUT0tEemlPNE9PdVVoNWFPM3pNYTRodGQwQlBcL1RXYm9ZalBFRkY1bm92dkNWcENCVnhHWkdaZ3hPMFFyMzdwRTJKVWVQZVwvUXBSWko3MnNHRXhBdmZicHJ4S0dEUFpTMEpObnpxbVhHUk5zMFRkVjhiTEtWQk5pa3BEMlAweThEOG5HIn0="
+  ]
 }
