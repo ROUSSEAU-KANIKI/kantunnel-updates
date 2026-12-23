@@ -2,7 +2,7 @@
   "app_update": {
     "version_code": 2,
     "version_name": "1.1",
-    "apk_url": "COLLER_ICI_LE_LIEN_DIRECT_APK",
+    "apk_url": "https://github.com/ROUSSEAU-KANIKI/kantunnel-updates/releases/download/v1.1/base.apk",
     "changelog": "• Requêtes max (1–100), pause automatique HTTP 429 et vrai Auto Reconnect\n• Trafic Download/Upload en temps réel (octets/KB) dès la tentative de connexion\n• Barre Tweaks = liste des fichiers, bouton VIEW = configuration du fichier sélectionné\n• Support de tous les formats d'UID VMess/VLESS (v1–v5, hex 32, ID texte → UUIDv5)\n• Corrections WebSocket + SSL/TLS (VMess AEAD, VLESS, Trojan) et expiration HH:mm",
     "force_update": false
   },
